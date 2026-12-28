@@ -65,6 +65,38 @@ buttons = [
   { action = "minimize", size = 16, image = "titlebar/minimize.svg", image_hover = "titlebar/minimize-hover.svg" },
 ]
 
+[bar]
+position = "bottom"
+background = "opaque"
+left = [{ id = "omarchy.menu", label = "Start" }, "omarchy.window-list"]
+right = [
+  "omarchy.indicators",
+  "omarchy.tray",
+  "omarchy.camera",
+  "omarchy.keyboard-layout",
+  "omarchy.system-update",
+  "omarchy.agents",
+  "omarchy.bluetooth",
+  "omarchy.audio",
+  "omarchy.network",
+  "omarchy.power",
+  { id = "omarchy.clock", format = "h:mm AP", format_alt = "d MMMM yyyy" },
+]
+
+[dock]
+visibility = "off"
+
+[desktop]
+side = "left"
+icons = [
+  { id = "computer", label = "My Omarchy" },
+  { id = "documents", label = "Homework" },
+  { id = "network", label = "The Neighbors" },
+  { id = "browser", label = "Cyberspace" },
+  { id = "terminal", label = "MS-DON'T" },
+  { id = "trash", label = "Regret Bin" },
+]
+
 [shell.bar]
 icon_file = "omarchy-95-icons.ttf"
 icon_size = 14
@@ -78,6 +110,10 @@ active = "#c00000"
 scale_with_font = true
 size_horizontal = 30
 size_vertical = 34
+item_border = "bevel(#ffffff #dfdfdf #808080 #000000)"
+item_border_width = 2
+active_item_border = "bevel(#000000 #808080 #dfdfdf #ffffff)"
+active_item_border_width = 2
 
 [shell.hyprland]
 active_border = "bevel(#dfdfdf #ffffff #808080 #000000)"
