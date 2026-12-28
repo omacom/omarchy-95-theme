@@ -143,6 +143,7 @@ selected_border_alpha = 1.0
 pressed_border = "bevel(#000000 #808080 #dfdfdf #ffffff)"
 pressed_fill_alpha = 0
 field_border = "bevel(#808080 #000000 #dfdfdf #ffffff)"
+field_focus_border = "bevel(#808080 #000080 #000080 #ffffff)"
 field_background = "#ffffff"
 selection_color = "#000080"
 selection_fill_alpha = 0.35
