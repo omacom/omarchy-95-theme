@@ -1,5 +1,7 @@
 # Omarchy 95
 
+**Omarchy 95 now ships with Omarchy.** Pick it under _Vintage Machines_ in the theme picker. This repo is archived, and changes happen in [omacom/omarchy](https://github.com/omacom/omarchy/tree/quattro/themes).
+
 Gray slabs, a Start button, and no reboot required.
 
 ![The desktop](preview.png)
